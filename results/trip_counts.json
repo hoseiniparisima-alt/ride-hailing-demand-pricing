@@ -1,0 +1,18 @@
+{
+  "per_file": {
+    "2025-01": 20405666,
+    "2025-02": 19339461,
+    "2025-03": 20536879
+  },
+  "total_trips": 60282006,
+  "in_period": 60282006,
+  "in_263_zones": 60279719,
+  "pricing_valid": 59407552,
+  "driver_pay_above_fare": 6311206,
+  "hours": 2159,
+  "panel_rows": 567817,
+  "zones_with_trips": 261,
+  "zero_share_of_panel": 0.0461,
+  "seconds": 10.7,
+  "trips_in_dst_gap_hour": 85
+}

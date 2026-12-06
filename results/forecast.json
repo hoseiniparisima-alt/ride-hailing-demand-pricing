@@ -1,0 +1,164 @@
+{
+  "rows": 522844,
+  "hours": 1988,
+  "zones": 263,
+  "mean_trips_per_zone_hour": 107.08,
+  "n_splits": 5,
+  "models": [
+    {
+      "model": "Seasonal baseline (same hour last week)",
+      "mae": 15.564,
+      "mae_std": 1.06,
+      "improvement_pct": 0.0
+    },
+    {
+      "model": "Ridge regression",
+      "mae": 14.5,
+      "mae_std": 0.779,
+      "improvement_pct": 6.835
+    },
+    {
+      "model": "HistGradientBoosting",
+      "mae": 12.073,
+      "mae_std": 0.479,
+      "improvement_pct": 22.43
+    }
+  ],
+  "folds": [
+    {
+      "fold": 1,
+      "model": "Seasonal baseline (same hour last week)",
+      "mae": 14.907,
+      "train_hours": 333,
+      "test_hours": 331,
+      "test_from": "2025-01-21 21:00:00",
+      "test_to": "2025-02-04 15:00:00"
+    },
+    {
+      "fold": 1,
+      "model": "Ridge regression",
+      "mae": 15.495,
+      "train_hours": 333,
+      "test_hours": 331,
+      "test_from": "2025-01-21 21:00:00",
+      "test_to": "2025-02-04 15:00:00"
+    },
+    {
+      "fold": 1,
+      "model": "HistGradientBoosting",
+      "mae": 12.474,
+      "train_hours": 333,
+      "test_hours": 331,
+      "test_from": "2025-01-21 21:00:00",
+      "test_to": "2025-02-04 15:00:00"
+    },
+    {
+      "fold": 2,
+      "model": "Seasonal baseline (same hour last week)",
+      "mae": 16.741,
+      "train_hours": 664,
+      "test_hours": 331,
+      "test_from": "2025-02-04 16:00:00",
+      "test_to": "2025-02-18 10:00:00"
+    },
+    {
+      "fold": 2,
+      "model": "Ridge regression",
+      "mae": 15.021,
+      "train_hours": 664,
+      "test_hours": 331,
+      "test_from": "2025-02-04 16:00:00",
+      "test_to": "2025-02-18 10:00:00"
+    },
+    {
+      "fold": 2,
+      "model": "HistGradientBoosting",
+      "mae": 12.628,
+      "train_hours": 664,
+      "test_hours": 331,
+      "test_from": "2025-02-04 16:00:00",
+      "test_to": "2025-02-18 10:00:00"
+    },
+    {
+      "fold": 3,
+      "model": "Seasonal baseline (same hour last week)",
+      "mae": 16.686,
+      "train_hours": 995,
+      "test_hours": 331,
+      "test_from": "2025-02-18 11:00:00",
+      "test_to": "2025-03-04 05:00:00"
+    },
+    {
+      "fold": 3,
+      "model": "Ridge regression",
+      "mae": 14.505,
+      "train_hours": 995,
+      "test_hours": 331,
+      "test_from": "2025-02-18 11:00:00",
+      "test_to": "2025-03-04 05:00:00"
+    },
+    {
+      "fold": 3,
+      "model": "HistGradientBoosting",
+      "mae": 12.063,
+      "train_hours": 995,
+      "test_hours": 331,
+      "test_from": "2025-02-18 11:00:00",
+      "test_to": "2025-03-04 05:00:00"
+    },
+    {
+      "fold": 4,
+      "model": "Seasonal baseline (same hour last week)",
+      "mae": 14.559,
+      "train_hours": 1326,
+      "test_hours": 331,
+      "test_from": "2025-03-04 06:00:00",
+      "test_to": "2025-03-18 04:00:00"
+    },
+    {
+      "fold": 4,
+      "model": "Ridge regression",
+      "mae": 13.795,
+      "train_hours": 1326,
+      "test_hours": 331,
+      "test_from": "2025-03-04 06:00:00",
+      "test_to": "2025-03-18 04:00:00"
+    },
+    {
+      "fold": 4,
+      "model": "HistGradientBoosting",
+      "mae": 11.621,
+      "train_hours": 1326,
+      "test_hours": 331,
+      "test_from": "2025-03-04 06:00:00",
+      "test_to": "2025-03-18 04:00:00"
+    },
+    {
+      "fold": 5,
+      "model": "Seasonal baseline (same hour last week)",
+      "mae": 14.926,
+      "train_hours": 1657,
+      "test_hours": 331,
+      "test_from": "2025-03-18 05:00:00",
+      "test_to": "2025-03-31 23:00:00"
+    },
+    {
+      "fold": 5,
+      "model": "Ridge regression",
+      "mae": 13.683,
+      "train_hours": 1657,
+      "test_hours": 331,
+      "test_from": "2025-03-18 05:00:00",
+      "test_to": "2025-03-31 23:00:00"
+    },
+    {
+      "fold": 5,
+      "model": "HistGradientBoosting",
+      "mae": 11.577,
+      "train_hours": 1657,
+      "test_hours": 331,
+      "test_from": "2025-03-18 05:00:00",
+      "test_to": "2025-03-31 23:00:00"
+    }
+  ]
+}

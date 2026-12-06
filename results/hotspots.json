@@ -1,0 +1,118 @@
+{
+  "city_pickups_per_hour": {
+    "Night (00–06)": 13515.0,
+    "Morning (06–12)": 29039.0,
+    "Afternoon (12–18)": 33286.0,
+    "Evening (18–24)": 35815.0
+  },
+  "top_zones": {
+    "Night (00–06)": [
+      [
+        "East Village",
+        "Manhattan",
+        324.2
+      ],
+      [
+        "Lower East Side",
+        "Manhattan",
+        294.2
+      ],
+      [
+        "Bushwick South",
+        "Brooklyn",
+        264.1
+      ],
+      [
+        "JFK Airport",
+        "Queens",
+        244.7
+      ],
+      [
+        "Bushwick North",
+        "Brooklyn",
+        240.6
+      ]
+    ],
+    "Morning (06–12)": [
+      [
+        "LaGuardia Airport",
+        "Queens",
+        387.8
+      ],
+      [
+        "East New York",
+        "Brooklyn",
+        363.1
+      ],
+      [
+        "JFK Airport",
+        "Queens",
+        360.8
+      ],
+      [
+        "Crown Heights North",
+        "Brooklyn",
+        351.2
+      ],
+      [
+        "Central Harlem North",
+        "Manhattan",
+        308.0
+      ]
+    ],
+    "Afternoon (12–18)": [
+      [
+        "LaGuardia Airport",
+        "Queens",
+        716.2
+      ],
+      [
+        "JFK Airport",
+        "Queens",
+        590.5
+      ],
+      [
+        "Midtown Center",
+        "Manhattan",
+        429.1
+      ],
+      [
+        "Crown Heights North",
+        "Brooklyn",
+        409.4
+      ],
+      [
+        "West Chelsea/Hudson Yards",
+        "Manhattan",
+        398.3
+      ]
+    ],
+    "Evening (18–24)": [
+      [
+        "LaGuardia Airport",
+        "Queens",
+        815.4
+      ],
+      [
+        "JFK Airport",
+        "Queens",
+        748.8
+      ],
+      [
+        "Midtown Center",
+        "Manhattan",
+        590.8
+      ],
+      [
+        "East Village",
+        "Manhattan",
+        572.3
+      ],
+      [
+        "Times Sq/Theatre District",
+        "Manhattan",
+        559.5
+      ]
+    ]
+  }
+}
