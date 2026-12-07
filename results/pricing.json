@@ -1,0 +1,519 @@
+{
+  "trips_used": 59407552,
+  "fare_per_mile": 5.19,
+  "avg_fare": 25.88,
+  "avg_miles": 4.99,
+  "avg_driver_pay": 19.58,
+  "driver_share": 0.7564,
+  "platform_margin": 0.2436,
+  "total_fare_musd": 1537.5,
+  "total_driver_pay_musd": 1162.9,
+  "platform_margin_musd": 374.6,
+  "fare_cut_if_no_commission_pct": 24.4,
+  "platform_margin_per_trip": 6.3,
+  "driver_pay_rise_if_all_fare_to_driver_pct": 32.2,
+  "share_trips_driver_pay_above_fare": 0.1062,
+  "by_hour": [
+    {
+      "hour": 0,
+      "trips": 2032598,
+      "fare_per_mile": 4.725,
+      "driver_share": 0.767,
+      "avg_fare": 25.068,
+      "avg_miles": 5.306
+    },
+    {
+      "hour": 1,
+      "trips": 1405468,
+      "fare_per_mile": 4.75,
+      "driver_share": 0.768,
+      "avg_fare": 24.724,
+      "avg_miles": 5.205
+    },
+    {
+      "hour": 2,
+      "trips": 994567,
+      "fare_per_mile": 4.641,
+      "driver_share": 0.769,
+      "avg_fare": 24.776,
+      "avg_miles": 5.339
+    },
+    {
+      "hour": 3,
+      "trips": 830878,
+      "fare_per_mile": 4.436,
+      "driver_share": 0.755,
+      "avg_fare": 26.727,
+      "avg_miles": 6.025
+    },
+    {
+      "hour": 4,
+      "trips": 872673,
+      "fare_per_mile": 4.422,
+      "driver_share": 0.727,
+      "avg_fare": 31.237,
+      "avg_miles": 7.064
+    },
+    {
+      "hour": 5,
+      "trips": 1057688,
+      "fare_per_mile": 4.344,
+      "driver_share": 0.733,
+      "avg_fare": 30.978,
+      "avg_miles": 7.131
+    },
+    {
+      "hour": 6,
+      "trips": 1695691,
+      "fare_per_mile": 4.568,
+      "driver_share": 0.764,
+      "avg_fare": 27.654,
+      "avg_miles": 6.054
+    },
+    {
+      "hour": 7,
+      "trips": 2594296,
+      "fare_per_mile": 5.258,
+      "driver_share": 0.756,
+      "avg_fare": 26.411,
+      "avg_miles": 5.023
+    },
+    {
+      "hour": 8,
+      "trips": 3169176,
+      "fare_per_mile": 5.553,
+      "driver_share": 0.751,
+      "avg_fare": 24.912,
+      "avg_miles": 4.486
+    },
+    {
+      "hour": 9,
+      "trips": 2878248,
+      "fare_per_mile": 5.287,
+      "driver_share": 0.75,
+      "avg_fare": 24.316,
+      "avg_miles": 4.599
+    },
+    {
+      "hour": 10,
+      "trips": 2609031,
+      "fare_per_mile": 5.177,
+      "driver_share": 0.751,
+      "avg_fare": 24.976,
+      "avg_miles": 4.824
+    },
+    {
+      "hour": 11,
+      "trips": 2531892,
+      "fare_per_mile": 5.244,
+      "driver_share": 0.751,
+      "avg_fare": 25.248,
+      "avg_miles": 4.814
+    },
+    {
+      "hour": 12,
+      "trips": 2580539,
+      "fare_per_mile": 5.266,
+      "driver_share": 0.753,
+      "avg_fare": 25.654,
+      "avg_miles": 4.872
+    },
+    {
+      "hour": 13,
+      "trips": 2695625,
+      "fare_per_mile": 5.312,
+      "driver_share": 0.755,
+      "avg_fare": 26.09,
+      "avg_miles": 4.911
+    },
+    {
+      "hour": 14,
+      "trips": 2932934,
+      "fare_per_mile": 5.451,
+      "driver_share": 0.766,
+      "avg_fare": 26.558,
+      "avg_miles": 4.872
+    },
+    {
+      "hour": 15,
+      "trips": 2990058,
+      "fare_per_mile": 5.598,
+      "driver_share": 0.767,
+      "avg_fare": 27.233,
+      "avg_miles": 4.865
+    },
+    {
+      "hour": 16,
+      "trips": 3094341,
+      "fare_per_mile": 5.671,
+      "driver_share": 0.769,
+      "avg_fare": 26.791,
+      "avg_miles": 4.724
+    },
+    {
+      "hour": 17,
+      "trips": 3425340,
+      "fare_per_mile": 5.794,
+      "driver_share": 0.764,
+      "avg_fare": 25.727,
+      "avg_miles": 4.44
+    },
+    {
+      "hour": 18,
+      "trips": 3559024,
+      "fare_per_mile": 5.702,
+      "driver_share": 0.754,
+      "avg_fare": 25.008,
+      "avg_miles": 4.386
+    },
+    {
+      "hour": 19,
+      "trips": 3430520,
+      "fare_per_mile": 5.335,
+      "driver_share": 0.754,
+      "avg_fare": 24.54,
+      "avg_miles": 4.6
+    },
+    {
+      "hour": 20,
+      "trips": 3243086,
+      "fare_per_mile": 5.038,
+      "driver_share": 0.754,
+      "avg_fare": 25.12,
+      "avg_miles": 4.986
+    },
+    {
+      "hour": 21,
+      "trips": 3109133,
+      "fare_per_mile": 5.015,
+      "driver_share": 0.745,
+      "avg_fare": 26.312,
+      "avg_miles": 5.247
+    },
+    {
+      "hour": 22,
+      "trips": 3029039,
+      "fare_per_mile": 4.969,
+      "driver_share": 0.754,
+      "avg_fare": 26.453,
+      "avg_miles": 5.323
+    },
+    {
+      "hour": 23,
+      "trips": 2645707,
+      "fare_per_mile": 4.807,
+      "driver_share": 0.762,
+      "avg_fare": 25.703,
+      "avg_miles": 5.347
+    }
+  ],
+  "by_weekday": [
+    {
+      "weekday": "Mon",
+      "trips": 7465237,
+      "fare_per_mile": 5.103,
+      "driver_share": 0.752,
+      "avg_fare": 25.964,
+      "avg_miles": 5.088
+    },
+    {
+      "weekday": "Tue",
+      "trips": 7220850,
+      "fare_per_mile": 5.32,
+      "driver_share": 0.747,
+      "avg_fare": 25.976,
+      "avg_miles": 4.883
+    },
+    {
+      "weekday": "Wed",
+      "trips": 8315223,
+      "fare_per_mile": 5.402,
+      "driver_share": 0.748,
+      "avg_fare": 26.688,
+      "avg_miles": 4.941
+    },
+    {
+      "weekday": "Thu",
+      "trips": 8694560,
+      "fare_per_mile": 5.439,
+      "driver_share": 0.74,
+      "avg_fare": 27.236,
+      "avg_miles": 5.008
+    },
+    {
+      "weekday": "Fri",
+      "trips": 9459171,
+      "fare_per_mile": 5.27,
+      "driver_share": 0.762,
+      "avg_fare": 25.746,
+      "avg_miles": 4.885
+    },
+    {
+      "weekday": "Sat",
+      "trips": 9864118,
+      "fare_per_mile": 5.054,
+      "driver_share": 0.773,
+      "avg_fare": 24.544,
+      "avg_miles": 4.856
+    },
+    {
+      "weekday": "Sun",
+      "trips": 8388393,
+      "fare_per_mile": 4.78,
+      "driver_share": 0.77,
+      "avg_fare": 25.239,
+      "avg_miles": 5.28
+    }
+  ],
+  "by_borough": [
+    {
+      "Borough": "Bronx",
+      "trips": 7652585,
+      "fare_per_mile": 4.533,
+      "driver_share": 0.831,
+      "avg_fare": 19.715,
+      "avg_miles": 4.349
+    },
+    {
+      "Borough": "Brooklyn",
+      "trips": 15886922,
+      "fare_per_mile": 5.351,
+      "driver_share": 0.79,
+      "avg_fare": 22.094,
+      "avg_miles": 4.129
+    },
+    {
+      "Borough": "Manhattan",
+      "trips": 22502270,
+      "fare_per_mile": 5.919,
+      "driver_share": 0.698,
+      "avg_fare": 29.709,
+      "avg_miles": 5.019
+    },
+    {
+      "Borough": "Queens",
+      "trips": 12454710,
+      "fare_per_mile": 4.358,
+      "driver_share": 0.799,
+      "avg_fare": 27.878,
+      "avg_miles": 6.396
+    },
+    {
+      "Borough": "Staten Island",
+      "trips": 911061,
+      "fare_per_mile": 4.16,
+      "driver_share": 0.813,
+      "avg_fare": 21.806,
+      "avg_miles": 5.242
+    }
+  ],
+  "zones_most_expensive": [
+    {
+      "zone": 211,
+      "trips": 334329,
+      "fare_per_mile": 7.468,
+      "driver_share": 0.649,
+      "avg_fare": 30.339,
+      "avg_miles": 4.063,
+      "Borough": "Manhattan",
+      "Zone": "SoHo"
+    },
+    {
+      "zone": 158,
+      "trips": 338179,
+      "fare_per_mile": 7.25,
+      "driver_share": 0.65,
+      "avg_fare": 30.654,
+      "avg_miles": 4.228,
+      "Borough": "Manhattan",
+      "Zone": "Meatpacking/West Village West"
+    },
+    {
+      "zone": 161,
+      "trips": 698536,
+      "fare_per_mile": 7.055,
+      "driver_share": 0.632,
+      "avg_fare": 38.415,
+      "avg_miles": 5.445,
+      "Borough": "Manhattan",
+      "Zone": "Midtown Center"
+    },
+    {
+      "zone": 237,
+      "trips": 478205,
+      "fare_per_mile": 6.962,
+      "driver_share": 0.658,
+      "avg_fare": 31.62,
+      "avg_miles": 4.542,
+      "Borough": "Manhattan",
+      "Zone": "Upper East Side South"
+    },
+    {
+      "zone": 163,
+      "trips": 477268,
+      "fare_per_mile": 6.962,
+      "driver_share": 0.643,
+      "avg_fare": 38.266,
+      "avg_miles": 5.497,
+      "Borough": "Manhattan",
+      "Zone": "Midtown North"
+    }
+  ],
+  "zones_cheapest": [
+    {
+      "zone": 44,
+      "trips": 25761,
+      "fare_per_mile": 3.656,
+      "driver_share": 0.801,
+      "avg_fare": 27.42,
+      "avg_miles": 7.501,
+      "Borough": "Staten Island",
+      "Zone": "Charleston/Tottenville"
+    },
+    {
+      "zone": 132,
+      "trips": 1047230,
+      "fare_per_mile": 3.708,
+      "driver_share": 0.827,
+      "avg_fare": 67.9,
+      "avg_miles": 18.314,
+      "Borough": "Queens",
+      "Zone": "JFK Airport"
+    },
+    {
+      "zone": 46,
+      "trips": 9821,
+      "fare_per_mile": 3.717,
+      "driver_share": 0.827,
+      "avg_fare": 33.605,
+      "avg_miles": 9.041,
+      "Borough": "Bronx",
+      "Zone": "City Island"
+    },
+    {
+      "zone": 204,
+      "trips": 15820,
+      "fare_per_mile": 3.719,
+      "driver_share": 0.792,
+      "avg_fare": 27.767,
+      "avg_miles": 7.467,
+      "Borough": "Staten Island",
+      "Zone": "Rossville/Woodrow"
+    },
+    {
+      "zone": 101,
+      "trips": 55433,
+      "fare_per_mile": 3.74,
+      "driver_share": 0.834,
+      "avg_fare": 25.717,
+      "avg_miles": 6.876,
+      "Borough": "Queens",
+      "Zone": "Glen Oaks"
+    }
+  ],
+  "zones_lowest_driver_share": [
+    {
+      "zone": 161,
+      "trips": 698536,
+      "fare_per_mile": 7.055,
+      "driver_share": 0.632,
+      "avg_fare": 38.415,
+      "avg_miles": 5.445,
+      "Borough": "Manhattan",
+      "Zone": "Midtown Center"
+    },
+    {
+      "zone": 163,
+      "trips": 477268,
+      "fare_per_mile": 6.962,
+      "driver_share": 0.643,
+      "avg_fare": 38.266,
+      "avg_miles": 5.497,
+      "Borough": "Manhattan",
+      "Zone": "Midtown North"
+    },
+    {
+      "zone": 162,
+      "trips": 464112,
+      "fare_per_mile": 6.451,
+      "driver_share": 0.646,
+      "avg_fare": 36.27,
+      "avg_miles": 5.622,
+      "Borough": "Manhattan",
+      "Zone": "Midtown East"
+    },
+    {
+      "zone": 211,
+      "trips": 334329,
+      "fare_per_mile": 7.468,
+      "driver_share": 0.649,
+      "avg_fare": 30.339,
+      "avg_miles": 4.063,
+      "Borough": "Manhattan",
+      "Zone": "SoHo"
+    },
+    {
+      "zone": 158,
+      "trips": 338179,
+      "fare_per_mile": 7.25,
+      "driver_share": 0.65,
+      "avg_fare": 30.654,
+      "avg_miles": 4.228,
+      "Borough": "Manhattan",
+      "Zone": "Meatpacking/West Village West"
+    }
+  ],
+  "zones_highest_driver_share": [
+    {
+      "zone": 194,
+      "trips": 10878,
+      "fare_per_mile": 4.731,
+      "driver_share": 1.152,
+      "avg_fare": 33.306,
+      "avg_miles": 7.04,
+      "Borough": "Manhattan",
+      "Zone": "Randalls Island"
+    },
+    {
+      "zone": 117,
+      "trips": 98494,
+      "fare_per_mile": 4.1,
+      "driver_share": 0.89,
+      "avg_fare": 25.941,
+      "avg_miles": 6.326,
+      "Borough": "Queens",
+      "Zone": "Hammels/Arverne"
+    },
+    {
+      "zone": 86,
+      "trips": 139902,
+      "fare_per_mile": 4.3,
+      "driver_share": 0.875,
+      "avg_fare": 23.871,
+      "avg_miles": 5.551,
+      "Borough": "Queens",
+      "Zone": "Far Rockaway"
+    },
+    {
+      "zone": 55,
+      "trips": 157879,
+      "fare_per_mile": 4.096,
+      "driver_share": 0.855,
+      "avg_fare": 22.831,
+      "avg_miles": 5.573,
+      "Borough": "Brooklyn",
+      "Zone": "Coney Island"
+    },
+    {
+      "zone": 147,
+      "trips": 127191,
+      "fare_per_mile": 4.736,
+      "driver_share": 0.853,
+      "avg_fare": 19.651,
+      "avg_miles": 4.149,
+      "Borough": "Bronx",
+      "Zone": "Longwood"
+    }
+  ],
+  "zone_corr_price_vs_driver_share": -0.779
+}

@@ -1,0 +1,7 @@
+{
+  "sample_trips": 1000000,
+  "groups": 155224,
+  "loop_seconds": 1.201,
+  "vectorised_seconds": 0.0263,
+  "speed_up": 45.6
+}
